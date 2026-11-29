@@ -410,7 +410,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     if args.version:
-        print("ota-tooling 0.1.0")
+        print("ota-tooling 0.0.1")
         return
 
     if args.command is None:
