@@ -56,6 +56,8 @@ sudo pipx uninstall --global ota-tooling
 
 # Usage
 
+See [OTA targets](docs/ota-targets.md) for package selection and architecture-specific signed metadata.
+
 ### Commands:
 
 **Compare**: `ota-build compare`
